@@ -1,0 +1,16 @@
+# Ralph Progress Log
+Started: Sat Oct 31 18:00:00 UTC 2026
+---
+
+## Codebase Patterns
+- Example: Use `IF NOT EXISTS` for all migrations to maintain idempotency.
+- Example: Export types directly from actions or schemas for frontend components.
+- Example: Keep each commit atomic with format `feat: [Story ID] - [Story Title]`.
+
+## 2026-10-31 18:15:00 UTC - US-001
+- Implemented: Created migration file `001_create_records.sql` and model schemas.
+- Files changed: `src/db/schema.ts`, `migrations/001_create_records.sql`
+- **Learnings for future iterations:**
+  - Database connection pool is initialized in `src/db/client.ts`.
+  - Always run `npm run typecheck` before running migration runner.
+---

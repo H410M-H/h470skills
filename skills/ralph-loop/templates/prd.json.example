@@ -1,0 +1,46 @@
+{
+  "project": "DemoApp",
+  "branchName": "ralph/feature-name",
+  "description": "Short description of the feature or refactor goal",
+  "userStories": [
+    {
+      "id": "US-001",
+      "title": "Add schema definitions or database migration",
+      "description": "As a developer, I need the database schema ready so the backend can store records.",
+      "acceptanceCriteria": [
+        "Create migration file with required columns and constraints",
+        "Migration applies cleanly without error",
+        "Typecheck passes"
+      ],
+      "priority": 1,
+      "passes": false,
+      "notes": ""
+    },
+    {
+      "id": "US-002",
+      "title": "Implement backend logic or API router endpoint",
+      "description": "As an API consumer, I need an endpoint to query and mutate records.",
+      "acceptanceCriteria": [
+        "Endpoint handles input validation and returns expected payload",
+        "Unit tests for controller pass",
+        "Typecheck passes"
+      ],
+      "priority": 2,
+      "passes": false,
+      "notes": ""
+    },
+    {
+      "id": "US-003",
+      "title": "Create frontend UI component and wire to API",
+      "description": "As a user, I want an interface to view and interact with the data.",
+      "acceptanceCriteria": [
+        "Component displays data cleanly and handles loading/error states",
+        "Typecheck passes",
+        "Tests pass"
+      ],
+      "priority": 3,
+      "passes": false,
+      "notes": ""
+    }
+  ]
+}
