@@ -13,6 +13,10 @@ It unifies:
 3. **Curated Production Skills**: Battle-tested playbooks across Next.js 15, React, TypeScript, FastAPI, PostgreSQL, Tailwind, CI/CD, and Security.
 4. **Codebase Memories**: Deep architectural context packages for user projects (`emochipk`, `msns-build`, `msns-home`, `syncbay`, and `lms-android`).
 
+[![CI](https://github.com/H410M-H/h470skills/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/H410M-H/h470skills/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/H410M-H/h470skills?include_prereleases&style=flat-square)](https://github.com/H410M-H/h470skills/releases) [![Discussions](https://img.shields.io/github/discussions/H410M-H/h470skills?style=flat-square)](https://github.com/H410M-H/h470skills/discussions) [![License](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
+
+![h470skills Overview](docs/screenshots/skills-overview.png)
+
 ---
 
 ## ⚡ Quick Installation
