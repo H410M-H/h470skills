@@ -84,3 +84,18 @@ pkg install postgresql
 initdb -D $PREFIX/var/lib/postgresql
 pg_ctl -D $PREFIX/var/lib/postgresql -l logfile start
 ```
+
+---
+
+## 5. Memory & Build Toolchain Optimization (Next.js, TypeScript, Native Addons)
+
+### Next.js & TypeScript Heap Guardrail
+When building Next.js projects or running full repository `tsc --noEmit` on Termux ARM64, V8 heap usage can exceed 1GB, risking silent OOM termination by Android's LowMemoryKiller (LMK). Always export:
+```bash
+export NODE_OPTIONS="--max-old-space-size=2048"
+export LD_PRELOAD="/data/data/com.termux/files/usr/lib/libtermux-exec.so"
+```
+
+### Prisma & Native Addon Resilience
+Native glibc binaries cannot execute under Termux Bionic libc without glibc bridges. When collecting page data during Next.js static site generation (`next build`), eagerly imported native C++ addons (`sharp`, `@prisma/client` query engines) can trigger `dlopen` architecture mismatches. Wrap database clients and native packages in lazy Proxies or dynamic imports so static page generation compiles cleanly without eager dlopen failures.
+
