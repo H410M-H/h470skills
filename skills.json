@@ -2,7 +2,7 @@
   "name": "h470skills",
   "version": "1.0.0",
   "author": "h410m-h",
-  "description": "Curated master collection of Google Antigravity (AGY) core skills, power-user capabilities, full-stack playbooks, and codebase memories.",
+  "description": "63 production-grade AI agent skills for Google Antigravity (AGY) & Claude Code. Multi-agent swarms, Bedrock models, full-stack playbooks, and codebase memories.",
   "categories": {
     "core-agy": {
       "title": "Google Antigravity Core & Builtin Skills",
@@ -313,6 +313,40 @@
           "name": "antigravity-skills-manager",
           "path": "skills/antigravity-skills-manager",
           "description": "Searches, installs, updates, and lists skills from the Antigravity Skill Vault. Use when choosing or managing workspace or global skills through the npm CLI."
+        }
+      ]
+    },
+    "ai-agentic": {
+      "title": "AI & Agentic Systems",
+      "description": "Multi-agent swarms, LLM provider gateways, cloud observability, and AI workflow patterns.",
+      "skills": [
+        {
+          "id": "swarm",
+          "name": "swarm",
+          "path": "skills/swarm",
+          "slash": "/swarm",
+          "description": "Design and implement multi-agent swarm systems where specialized agents hand off tasks to each other. Covers OpenAI Swarm, LiteLLM-backed swarms (Bedrock/Qwen/Claude), CrewAI, and the Antigravity/Claude Code agent workflow pattern."
+        },
+        {
+          "id": "bedrock-models",
+          "name": "bedrock-models",
+          "path": "skills/bedrock-models",
+          "slash": "/bedrock-models",
+          "description": "Complete reference for Amazon Bedrock models available in ap-southeast-2: which are accessible, how to invoke them via the Converse API and inference profiles, pricing, and how to request access to new models."
+        },
+        {
+          "id": "litellm-bedrock",
+          "name": "litellm-bedrock",
+          "path": "skills/litellm-bedrock",
+          "slash": "/litellm-bedrock",
+          "description": "Run and use the LiteLLM proxy as an OpenAI-compatible gateway to Amazon Bedrock models. Config at ~/open-webui/litellm-config.yaml. Use when you need to access Qwen, Claude, DeepSeek or other Bedrock models via any OpenAI-compatible client or SDK."
+        },
+        {
+          "id": "cloudwatch-omni-syncbay",
+          "name": "cloudwatch-omni-syncbay",
+          "path": "skills/cloudwatch-omni-syncbay",
+          "slash": "/cloudwatch-omni-syncbay",
+          "description": "CloudWatch Omni observability setup for Syncbay. Space in ap-southeast-2, dashboard, alerts, and what's flowing. Use to recall the Omni setup, query the dashboard, or create new alerts and views for Syncbay."
         }
       ]
     },

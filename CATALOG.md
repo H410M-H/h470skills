@@ -1,6 +1,6 @@
 # 🚀 h470skills — Master AGY & AI Engineering Skills Catalog
 
-> A unified, battle-tested collection of **51 Agent Skills** engineered for Google Antigravity (`agy`), Claude Code, and agentic workflows.
+> A unified, battle-tested collection of **63 Agent Skills** engineered for Google Antigravity (`agy`), Claude Code, and agentic workflows.
 
 ---
 
@@ -93,6 +93,19 @@ Docker containerization, CI/CD pipelines, Git mastery, security auditing, refact
 | [`prompt-engineering-patterns`](./skills/prompt-engineering-patterns/SKILL.md) | `/prompt-engineering-patterns` | Master advanced prompt engineering techniques to maximize LLM performance, reliability, and controllability in production. Use when optim... |
 | [`seo-structure-architect`](./skills/seo-structure-architect/SKILL.md) | `/seo-structure-architect` | Analyzes and optimizes content structure including header hierarchy, suggests schema markup, and internal linking opportunities. Creates ... |
 | [`antigravity-skills-manager`](./skills/antigravity-skills-manager/SKILL.md) | `/antigravity-skills-manager` | Searches, installs, updates, and lists skills from the Antigravity Skill Vault. Use when choosing or managing workspace or global skills ... |
+
+---
+
+## 📦 AI & Agentic Systems
+
+Multi-agent orchestration, LLM provider gateways, cloud observability, and AI workflow patterns.
+
+| Skill | Slash Command | Description |
+| :--- | :--- | :--- |
+| [`swarm`](./skills/swarm/SKILL.md) | `/swarm` | Design multi-agent swarm systems: OpenAI Swarm, LiteLLM-backed swarms on Bedrock (Qwen/Claude), CrewAI, and Claude Code fork patterns. Use when building systems where multiple AI agents collaborate, delegate, or specialize. |
+| [`bedrock-models`](./skills/bedrock-models/SKILL.md) | `/bedrock-models` | Complete reference for Amazon Bedrock model access in ap-southeast-2: working models, inference profiles, pricing, credits, and enabling new models. Use when selecting or invoking Bedrock models. |
+| [`litellm-bedrock`](./skills/litellm-bedrock/SKILL.md) | `/litellm-bedrock` | Run LiteLLM as an OpenAI-compatible Bedrock gateway at localhost:4000. Covers config, all 7 models, Python/curl/OpenAI SDK usage. Use when you need to access Qwen, Claude, DeepSeek or other Bedrock models via any OpenAI-compatible client or SDK. |
+| [`cloudwatch-omni-syncbay`](./skills/cloudwatch-omni-syncbay/SKILL.md) | `/cloudwatch-omni-syncbay` | CloudWatch Omni observability for Syncbay: Space IDs, dashboard panels, alerts, SQL query patterns, and the us-east-1 SCP limitation. Use to recall the Omni setup or create new alerts and views. |
 
 ---
 

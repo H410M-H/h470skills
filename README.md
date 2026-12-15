@@ -1,11 +1,11 @@
 # 🚀 h470skills — The Master Antigravity & Agentic Skills Repository
 
 [![Antigravity](https://img.shields.io/badge/Google-Antigravity%20AGY-4285F4?style=flat-square&logo=google)](https://antigravity.google)
-[![Skills Count](https://img.shields.io/badge/Skills-51%20Total-00C853?style=flat-square)](#-skills-inventory)
+[![Skills Count](https://img.shields.io/badge/Skills-63%20Total-00C853?style=flat-square)](#-skills-inventory)
 [![Platform](https://img.shields.io/badge/Platform-Termux%20%7C%20Linux%20%7C%20macOS-FF6F00?style=flat-square)](#-installation)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 
-**`h470skills`** is a curated, production-grade master repository of **51 Agent Skills** engineered for **Google Antigravity (`agy`)**, Antigravity IDE, Antigravity 2.0, and compatible AI agent runtimes.
+**`h470skills`** is a curated, production-grade master repository of **63 Agent Skills** engineered for **Google Antigravity (`agy`)** and **Claude Code**, Antigravity IDE, Antigravity 2.0, and compatible AI agent runtimes.
 
 It unifies:
 1. **Google Antigravity Core Builtins**: The complete official system skills (customizations, automations, generative UI, dynamic workflows, and plugins).
@@ -135,7 +135,19 @@ Infrastructure as code, CI/CD, testing, refactoring, security auditing, and deve
 
 ---
 
-### 6. 🏛️ Private Codebase Memories
+### 6. 🤖 AI & Agentic Systems
+Multi-agent orchestration, LLM provider gateways, cloud observability, and AI workflow patterns:
+
+| Skill | Slash Command | Description |
+| :--- | :--- | :--- |
+| [`swarm`](./skills/swarm/SKILL.md) | `/swarm` | Design multi-agent swarm systems: OpenAI Swarm, LiteLLM-backed swarms on Bedrock (Qwen/Claude), CrewAI, and Claude Code fork patterns. |
+| [`bedrock-models`](./skills/bedrock-models/SKILL.md) | `/bedrock-models` | Complete reference for Amazon Bedrock model access in ap-southeast-2: working models, inference profiles, pricing, credits, and enabling new models. |
+| [`litellm-bedrock`](./skills/litellm-bedrock/SKILL.md) | `/litellm-bedrock` | Run LiteLLM as an OpenAI-compatible Bedrock gateway at localhost:4000. Covers config, all 7 models, Python/curl/OpenAI SDK usage. |
+| [`cloudwatch-omni-syncbay`](./skills/cloudwatch-omni-syncbay/SKILL.md) | `/cloudwatch-omni-syncbay` | CloudWatch Omni observability for Syncbay: Space IDs, dashboard panels, alerts, SQL query patterns, and the us-east-1 SCP limitation. |
+
+---
+
+### 7. 🏛️ Private Codebase Memories
 Persistent architectural memory packages for key project codebases:
 
 | Skill | Slash Command | Description |
@@ -157,14 +169,14 @@ h470skills/
 ├── skills.json             # Machine-readable skill manifest
 ├── install.sh              # One-command installer (global or local)
 ├── generate_manifest.py    # Automation script to rebuild catalog & manifest
-└── skills/                 # All 51 skill runbooks
+└── skills/                 # All 63 skill runbooks
     ├── agy-customizations/
     ├── antigravity_guide/
     ├── artemis-mobile-testing/
     ├── docker-containerization-expert/
     ├── nextjs-app-router-patterns/
     ├── termux-android-poweruser/
-    └── ... (51 skills)
+    └── ... (63 skills)
 ```
 
 ---
