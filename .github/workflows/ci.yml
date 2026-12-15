@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    name: ci
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate manifest, scripts & skills
+        run: |
+          python3 -m json.tool skills.json > /dev/null
+          python3 -m py_compile generate_manifest.py
+          bash -n install.sh
+          test -s README.md
+          test -s CATALOG.md
